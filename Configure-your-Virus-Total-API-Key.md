@@ -1,0 +1,17 @@
+# Steps to Obtain Your VirusTotal API Key
+
+1. Log in or register on the [VirusTotal](https://www.virustotal.com) web application.
+
+2. Once logged in, click the **API key** link.
+
+   ![image](https://github.com/user-attachments/assets/f2a12690-679e-4c92-b984-2d78ae6565f1)
+
+3. You’ll see your API key (it may be blurred for security).
+
+   ![image](https://github.com/user-attachments/assets/80cec8b2-a39d-4cec-acdf-c8722daba02d)
+
+4. Copy the API key and set it as the `VT_API_KEY` environment variable.
+
+   ![image](https://github.com/user-attachments/assets/afacfd86-dee4-417f-9a99-2d893124b50d)
+
+5. That’s it! You can now access all features of our tool without any issues.
