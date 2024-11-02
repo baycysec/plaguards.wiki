@@ -1,4 +1,4 @@
-# Steps to Obtain Your VirusTotal API Key
+# Steps to Obtain and Configure your VirusTotal API Key
 
 1. Log in or register on the [VirusTotal](https://www.virustotal.com) web application.
 
