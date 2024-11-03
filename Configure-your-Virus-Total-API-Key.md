@@ -11,9 +11,7 @@
    ![image](https://github.com/user-attachments/assets/80cec8b2-a39d-4cec-acdf-c8722daba02d)
 
 4. Copy the API key and set it as the `VT_API_KEY` environment variable at Dockerfile.
-
    
-![image](https://github.com/user-attachments/assets/77c916e1-3499-45ef-a8dd-621ce9241238)
-
-
+   ![image](https://github.com/user-attachments/assets/48112b4c-3933-4890-a5e8-9ff1aa1b6bb3)
+ 
 5. That’s it! You can now access all features of our tool without any issues.
